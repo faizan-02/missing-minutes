@@ -1,0 +1,805 @@
+{
+  "computer": {
+    "cpu": "AMD Ryzen 5 7430U with Radeon Graphics",
+    "cores": 6,
+    "logical_processors": 12,
+    "windows": "10.0.26300",
+    "python": "3.11.15",
+    "libraries": {
+      "torch": "2.16.0+cpu",
+      "onnxruntime": "1.32.0",
+      "openvino": "2026.5.1",
+      "numpy": "2.4.6",
+      "pillow": "13.0.0"
+    },
+    "plugged_in": true,
+    "windows_power_mode": "best performance",
+    "other_programs_cpu_percent_before": 8.4,
+    "free_memory_mb_before": 4009
+  },
+  "heat_seconds": 45.0,
+  "rounds": 5,
+  "seconds": 1.5,
+  "results": [
+    {
+      "model": "osnet_x1_0",
+      "runtime": "onnxruntime",
+      "threads": 1,
+      "batch": 1,
+      "cores_used": 1.0,
+      "model_only": {
+        "photos_per_second": 42.2,
+        "rounds": [
+          42.7,
+          42.2,
+          41.4,
+          42.1,
+          42.3
+        ],
+        "spread_percent": 3.2,
+        "latency_ms_median": 23.45,
+        "latency_ms_p95": 25.98
+      },
+      "end_to_end": {
+        "photos_per_second": 39.7,
+        "rounds": [
+          40.3,
+          39.7,
+          38.9,
+          39.7,
+          39.8
+        ],
+        "spread_percent": 3.5,
+        "latency_ms_median": 24.93,
+        "latency_ms_p95": 27.47
+      },
+      "batches_timed": 300,
+      "speed_up": 1.0,
+      "speed_up_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "osnet_x1_0_int8_u8",
+      "runtime": "onnxruntime",
+      "threads": 1,
+      "batch": 1,
+      "cores_used": 0.99,
+      "model_only": {
+        "photos_per_second": 53.4,
+        "rounds": [
+          54.1,
+          53.4,
+          52.8,
+          53.5,
+          53.0
+        ],
+        "spread_percent": 2.4,
+        "latency_ms_median": 18.44,
+        "latency_ms_p95": 21.09
+      },
+      "end_to_end": {
+        "photos_per_second": 49.6,
+        "rounds": [
+          50.3,
+          49.6,
+          49.2,
+          49.8,
+          49.2
+        ],
+        "spread_percent": 2.4,
+        "latency_ms_median": 19.83,
+        "latency_ms_p95": 22.63
+      },
+      "batches_timed": 374,
+      "speed_up": 1.25,
+      "speed_up_range": [
+        1.24,
+        1.26
+      ]
+    },
+    {
+      "model": "osnet_x1_0_int8_u8_safe_pc",
+      "runtime": "onnxruntime",
+      "threads": 1,
+      "batch": 1,
+      "cores_used": 0.99,
+      "model_only": {
+        "photos_per_second": 52.9,
+        "rounds": [
+          54.1,
+          46.6,
+          52.9,
+          52.1,
+          52.9
+        ],
+        "spread_percent": 14.2,
+        "latency_ms_median": 18.66,
+        "latency_ms_p95": 23.49
+      },
+      "end_to_end": {
+        "photos_per_second": 49.2,
+        "rounds": [
+          50.2,
+          43.4,
+          49.2,
+          48.5,
+          49.2
+        ],
+        "spread_percent": 13.8,
+        "latency_ms_median": 20.11,
+        "latency_ms_p95": 25.17
+      },
+      "batches_timed": 363,
+      "speed_up": 1.24,
+      "speed_up_range": [
+        1.09,
+        1.26
+      ]
+    },
+    {
+      "model": "osnet_x0_5",
+      "runtime": "onnxruntime",
+      "threads": 1,
+      "batch": 1,
+      "cores_used": 1.07,
+      "model_only": {
+        "photos_per_second": 123.3,
+        "rounds": [
+          126.4,
+          130.0,
+          116.7,
+          123.3,
+          121.5
+        ],
+        "spread_percent": 10.8,
+        "latency_ms_median": 7.68,
+        "latency_ms_p95": 10.27
+      },
+      "end_to_end": {
+        "photos_per_second": 103.7,
+        "rounds": [
+          106.4,
+          109.7,
+          98.4,
+          103.7,
+          102.2
+        ],
+        "spread_percent": 10.9,
+        "latency_ms_median": 9.14,
+        "latency_ms_p95": 12.25
+      },
+      "batches_timed": 783,
+      "speed_up": 2.61,
+      "speed_up_range": [
+        2.53,
+        2.76
+      ]
+    },
+    {
+      "model": "osnet_x0_5_int8_u8",
+      "runtime": "onnxruntime",
+      "threads": 1,
+      "batch": 1,
+      "cores_used": 1.05,
+      "model_only": {
+        "photos_per_second": 112.0,
+        "rounds": [
+          112.1,
+          107.4,
+          102.7,
+          112.0,
+          114.7
+        ],
+        "spread_percent": 10.7,
+        "latency_ms_median": 8.68,
+        "latency_ms_p95": 11.82
+      },
+      "end_to_end": {
+        "photos_per_second": 96.2,
+        "rounds": [
+          96.6,
+          92.7,
+          88.4,
+          96.2,
+          98.8
+        ],
+        "spread_percent": 10.7,
+        "latency_ms_median": 10.14,
+        "latency_ms_p95": 13.6
+      },
+      "batches_timed": 711,
+      "speed_up": 2.4,
+      "speed_up_range": [
+        2.27,
+        2.48
+      ]
+    },
+    {
+      "model": "osnet_x0_5_int8_u8_safe_pc",
+      "runtime": "onnxruntime",
+      "threads": 1,
+      "batch": 1,
+      "cores_used": 1.03,
+      "model_only": {
+        "photos_per_second": 112.2,
+        "rounds": [
+          112.3,
+          113.4,
+          112.2,
+          112.1,
+          112.1
+        ],
+        "spread_percent": 1.2,
+        "latency_ms_median": 8.68,
+        "latency_ms_p95": 10.57
+      },
+      "end_to_end": {
+        "photos_per_second": 96.8,
+        "rounds": [
+          96.9,
+          97.9,
+          96.6,
+          96.7,
+          96.8
+        ],
+        "spread_percent": 1.4,
+        "latency_ms_median": 10.11,
+        "latency_ms_p95": 12.12
+      },
+      "batches_timed": 730,
+      "speed_up": 2.44,
+      "speed_up_range": [
+        2.4,
+        2.48
+      ]
+    },
+    {
+      "model": "osnet_x0_25",
+      "runtime": "onnxruntime",
+      "threads": 1,
+      "batch": 1,
+      "cores_used": 1.15,
+      "model_only": {
+        "photos_per_second": 299.3,
+        "rounds": [
+          302.6,
+          262.7,
+          299.3,
+          297.9,
+          307.2
+        ],
+        "spread_percent": 14.8,
+        "latency_ms_median": 3.19,
+        "latency_ms_p95": 4.73
+      },
+      "end_to_end": {
+        "photos_per_second": 214.1,
+        "rounds": [
+          217.0,
+          188.8,
+          214.1,
+          213.0,
+          218.5
+        ],
+        "spread_percent": 13.9,
+        "latency_ms_median": 4.5,
+        "latency_ms_p95": 6.53
+      },
+      "batches_timed": 1580,
+      "speed_up": 5.38,
+      "speed_up_range": [
+        4.76,
+        5.5
+      ]
+    },
+    {
+      "model": "osnet_x0_25_int8_u8",
+      "runtime": "onnxruntime",
+      "threads": 1,
+      "batch": 1,
+      "cores_used": 1.09,
+      "model_only": {
+        "photos_per_second": 177.8,
+        "rounds": [
+          185.5,
+          170.3,
+          172.1,
+          177.8,
+          181.8
+        ],
+        "spread_percent": 8.6,
+        "latency_ms_median": 5.4,
+        "latency_ms_p95": 7.34
+      },
+      "end_to_end": {
+        "photos_per_second": 143.2,
+        "rounds": [
+          149.9,
+          137.9,
+          139.1,
+          143.2,
+          146.7
+        ],
+        "spread_percent": 8.4,
+        "latency_ms_median": 6.71,
+        "latency_ms_p95": 9.0
+      },
+      "batches_timed": 1076,
+      "speed_up": 3.61,
+      "speed_up_range": [
+        3.47,
+        3.72
+      ]
+    },
+    {
+      "model": "osnet_x0_25_int8_u8_safe_pc",
+      "runtime": "onnxruntime",
+      "threads": 1,
+      "batch": 1,
+      "cores_used": 1.01,
+      "model_only": {
+        "photos_per_second": 179.5,
+        "rounds": [
+          181.9,
+          165.5,
+          179.5,
+          180.8,
+          175.2
+        ],
+        "spread_percent": 9.1,
+        "latency_ms_median": 5.44,
+        "latency_ms_p95": 7.38
+      },
+      "end_to_end": {
+        "photos_per_second": 145.2,
+        "rounds": [
+          147.0,
+          133.9,
+          145.2,
+          145.6,
+          141.1
+        ],
+        "spread_percent": 9.0,
+        "latency_ms_median": 6.75,
+        "latency_ms_p95": 8.93
+      },
+      "batches_timed": 1071,
+      "speed_up": 3.65,
+      "speed_up_range": [
+        3.37,
+        3.73
+      ]
+    },
+    {
+      "model": "osnet_x0_5_192x96",
+      "runtime": "onnxruntime",
+      "threads": 1,
+      "batch": 1,
+      "cores_used": 1.1,
+      "model_only": {
+        "photos_per_second": 210.7,
+        "rounds": [
+          212.5,
+          193.2,
+          207.9,
+          210.7,
+          212.0
+        ],
+        "spread_percent": 9.2,
+        "latency_ms_median": 4.61,
+        "latency_ms_p95": 6.23
+      },
+      "end_to_end": {
+        "photos_per_second": 171.8,
+        "rounds": [
+          172.9,
+          157.3,
+          167.7,
+          171.8,
+          173.0
+        ],
+        "spread_percent": 9.1,
+        "latency_ms_median": 5.7,
+        "latency_ms_p95": 7.67
+      },
+      "batches_timed": 1266,
+      "speed_up": 4.31,
+      "speed_up_range": [
+        3.96,
+        4.35
+      ]
+    },
+    {
+      "model": "osnet_x1_0",
+      "runtime": "onnxruntime",
+      "threads": 6,
+      "batch": 1,
+      "cores_used": 5.91,
+      "model_only": {
+        "photos_per_second": 79.2,
+        "rounds": [
+          77.2,
+          78.9,
+          79.2,
+          81.0,
+          79.2
+        ],
+        "spread_percent": 4.7,
+        "latency_ms_median": 12.4,
+        "latency_ms_p95": 14.1
+      },
+      "end_to_end": {
+        "photos_per_second": 67.1,
+        "rounds": [
+          65.9,
+          67.1,
+          67.2,
+          68.6,
+          67.1
+        ],
+        "spread_percent": 4.0,
+        "latency_ms_median": 14.65,
+        "latency_ms_p95": 16.51
+      },
+      "batches_timed": 505,
+      "speed_up": 1.0,
+      "speed_up_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "osnet_x1_0_int8_u8",
+      "runtime": "onnxruntime",
+      "threads": 6,
+      "batch": 1,
+      "cores_used": 5.9,
+      "model_only": {
+        "photos_per_second": 88.7,
+        "rounds": [
+          91.5,
+          88.7,
+          87.2,
+          90.3,
+          88.7
+        ],
+        "spread_percent": 4.9,
+        "latency_ms_median": 11.23,
+        "latency_ms_p95": 12.42
+      },
+      "end_to_end": {
+        "photos_per_second": 74.5,
+        "rounds": [
+          76.8,
+          74.5,
+          73.3,
+          76.0,
+          74.3
+        ],
+        "spread_percent": 4.8,
+        "latency_ms_median": 13.35,
+        "latency_ms_p95": 14.62
+      },
+      "batches_timed": 564,
+      "speed_up": 1.11,
+      "speed_up_range": [
+        1.09,
+        1.17
+      ]
+    },
+    {
+      "model": "osnet_x1_0_int8_u8_safe_pc",
+      "runtime": "onnxruntime",
+      "threads": 6,
+      "batch": 1,
+      "cores_used": 5.9,
+      "model_only": {
+        "photos_per_second": 88.0,
+        "rounds": [
+          88.5,
+          85.9,
+          86.6,
+          90.4,
+          88.0
+        ],
+        "spread_percent": 5.1,
+        "latency_ms_median": 11.37,
+        "latency_ms_p95": 12.76
+      },
+      "end_to_end": {
+        "photos_per_second": 73.9,
+        "rounds": [
+          74.4,
+          72.1,
+          72.6,
+          75.8,
+          73.9
+        ],
+        "spread_percent": 4.9,
+        "latency_ms_median": 13.51,
+        "latency_ms_p95": 15.45
+      },
+      "batches_timed": 555,
+      "speed_up": 1.1,
+      "speed_up_range": [
+        1.07,
+        1.13
+      ]
+    },
+    {
+      "model": "osnet_x0_5",
+      "runtime": "onnxruntime",
+      "threads": 6,
+      "batch": 1,
+      "cores_used": 5.98,
+      "model_only": {
+        "photos_per_second": 185.0,
+        "rounds": [
+          186.7,
+          185.0,
+          180.9,
+          175.5,
+          188.7
+        ],
+        "spread_percent": 7.1,
+        "latency_ms_median": 5.3,
+        "latency_ms_p95": 6.35
+      },
+      "end_to_end": {
+        "photos_per_second": 132.2,
+        "rounds": [
+          133.6,
+          132.2,
+          129.3,
+          127.0,
+          134.5
+        ],
+        "spread_percent": 5.7,
+        "latency_ms_median": 7.46,
+        "latency_ms_p95": 8.87
+      },
+      "batches_timed": 987,
+      "speed_up": 1.97,
+      "speed_up_range": [
+        1.85,
+        2.03
+      ]
+    },
+    {
+      "model": "osnet_x0_5_int8_u8",
+      "runtime": "onnxruntime",
+      "threads": 6,
+      "batch": 1,
+      "cores_used": 5.97,
+      "model_only": {
+        "photos_per_second": 146.7,
+        "rounds": [
+          146.3,
+          133.2,
+          147.1,
+          146.7,
+          147.8
+        ],
+        "spread_percent": 9.9,
+        "latency_ms_median": 6.81,
+        "latency_ms_p95": 8.68
+      },
+      "end_to_end": {
+        "photos_per_second": 112.2,
+        "rounds": [
+          112.2,
+          102.3,
+          112.3,
+          112.1,
+          112.6
+        ],
+        "spread_percent": 9.2,
+        "latency_ms_median": 8.82,
+        "latency_ms_p95": 11.25
+      },
+      "batches_timed": 829,
+      "speed_up": 1.67,
+      "speed_up_range": [
+        1.52,
+        1.7
+      ]
+    },
+    {
+      "model": "osnet_x0_5_int8_u8_safe_pc",
+      "runtime": "onnxruntime",
+      "threads": 6,
+      "batch": 1,
+      "cores_used": 6.01,
+      "model_only": {
+        "photos_per_second": 147.9,
+        "rounds": [
+          148.0,
+          149.8,
+          147.3,
+          146.9,
+          147.9
+        ],
+        "spread_percent": 1.9,
+        "latency_ms_median": 6.76,
+        "latency_ms_p95": 8.07
+      },
+      "end_to_end": {
+        "photos_per_second": 113.4,
+        "rounds": [
+          113.6,
+          114.3,
+          113.2,
+          112.1,
+          113.4
+        ],
+        "spread_percent": 1.9,
+        "latency_ms_median": 8.77,
+        "latency_ms_p95": 10.34
+      },
+      "batches_timed": 853,
+      "speed_up": 1.69,
+      "speed_up_range": [
+        1.63,
+        1.72
+      ]
+    },
+    {
+      "model": "osnet_x0_25",
+      "runtime": "onnxruntime",
+      "threads": 6,
+      "batch": 1,
+      "cores_used": 5.94,
+      "model_only": {
+        "photos_per_second": 330.2,
+        "rounds": [
+          330.9,
+          335.8,
+          330.2,
+          329.4,
+          329.4
+        ],
+        "spread_percent": 1.9,
+        "latency_ms_median": 2.95,
+        "latency_ms_p95": 3.72
+      },
+      "end_to_end": {
+        "photos_per_second": 200.1,
+        "rounds": [
+          200.5,
+          203.9,
+          200.1,
+          199.2,
+          199.6
+        ],
+        "spread_percent": 2.4,
+        "latency_ms_median": 4.88,
+        "latency_ms_p95": 6.16
+      },
+      "batches_timed": 1507,
+      "speed_up": 2.98,
+      "speed_up_range": [
+        2.9,
+        3.04
+      ]
+    },
+    {
+      "model": "osnet_x0_25_int8_u8",
+      "runtime": "onnxruntime",
+      "threads": 6,
+      "batch": 1,
+      "cores_used": 5.92,
+      "model_only": {
+        "photos_per_second": 187.0,
+        "rounds": [
+          197.5,
+          172.6,
+          187.0,
+          194.5,
+          183.9
+        ],
+        "spread_percent": 13.3,
+        "latency_ms_median": 5.32,
+        "latency_ms_p95": 6.45
+      },
+      "end_to_end": {
+        "photos_per_second": 136.0,
+        "rounds": [
+          143.3,
+          126.1,
+          136.0,
+          141.7,
+          134.0
+        ],
+        "spread_percent": 12.7,
+        "latency_ms_median": 7.27,
+        "latency_ms_p95": 8.73
+      },
+      "batches_timed": 1022,
+      "speed_up": 2.02,
+      "speed_up_range": [
+        1.88,
+        2.17
+      ]
+    },
+    {
+      "model": "osnet_x0_25_int8_u8_safe_pc",
+      "runtime": "onnxruntime",
+      "threads": 6,
+      "batch": 1,
+      "cores_used": 5.94,
+      "model_only": {
+        "photos_per_second": 191.1,
+        "rounds": [
+          199.2,
+          170.3,
+          191.1,
+          193.0,
+          189.6
+        ],
+        "spread_percent": 15.1,
+        "latency_ms_median": 5.29,
+        "latency_ms_p95": 6.56
+      },
+      "end_to_end": {
+        "photos_per_second": 138.5,
+        "rounds": [
+          146.1,
+          123.7,
+          138.5,
+          140.3,
+          138.1
+        ],
+        "spread_percent": 16.1,
+        "latency_ms_median": 7.19,
+        "latency_ms_p95": 8.97
+      },
+      "batches_timed": 1031,
+      "speed_up": 2.06,
+      "speed_up_range": [
+        1.84,
+        2.22
+      ]
+    },
+    {
+      "model": "osnet_x0_5_192x96",
+      "runtime": "onnxruntime",
+      "threads": 6,
+      "batch": 1,
+      "cores_used": 5.9,
+      "model_only": {
+        "photos_per_second": 274.8,
+        "rounds": [
+          280.8,
+          276.6,
+          259.2,
+          268.0,
+          274.8
+        ],
+        "spread_percent": 7.9,
+        "latency_ms_median": 3.6,
+        "latency_ms_p95": 4.44
+      },
+      "end_to_end": {
+        "photos_per_second": 192.3,
+        "rounds": [
+          196.4,
+          193.5,
+          177.5,
+          188.0,
+          192.3
+        ],
+        "spread_percent": 9.9,
+        "latency_ms_median": 5.18,
+        "latency_ms_p95": 6.34
+      },
+      "batches_timed": 1424,
+      "speed_up": 2.87,
+      "speed_up_range": [
+        2.64,
+        2.98
+      ]
+    }
+  ]
+}

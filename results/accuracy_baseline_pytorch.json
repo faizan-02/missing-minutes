@@ -1,0 +1,21 @@
+{
+  "name": "baseline_pytorch",
+  "arch": "osnet_x1_0",
+  "weights": "osnet_x1_0_market1501.pth",
+  "query_images": 3368,
+  "gallery_images": 15913,
+  "feature_size": 512,
+  "euclidean_raw": {
+    "rank1": 94.35866983372921,
+    "rank5": 97.83254156769597,
+    "mAP": 82.54965323638329,
+    "queries_scored": 3368
+  },
+  "cosine_normalised": {
+    "rank1": 94.23990498812351,
+    "rank5": 97.80285035629454,
+    "mAP": 83.56955416211882,
+    "queries_scored": 3368
+  },
+  "seconds": 472.2
+}

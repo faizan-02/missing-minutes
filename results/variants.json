@@ -1,0 +1,281 @@
+{
+  "required_speed_up": 4.5,
+  "chosen": {
+    "model": "osnet_x0_25",
+    "rank1": 91.48,
+    "mAP": 77.39,
+    "speed_up": 5.99,
+    "speed_up_range": [
+      5.92,
+      6.08
+    ],
+    "photos_per_second": 267.2,
+    "size_mb": 1.54
+  },
+  "variants": [
+    {
+      "model": "osnet_x0_25_192x96",
+      "rank1": 86.25,
+      "mAP": 66.84,
+      "speed_up": 9.14,
+      "speed_up_range": [
+        8.99,
+        9.54
+      ],
+      "photos_per_second": 412.1,
+      "size_mb": 1.54
+    },
+    {
+      "model": "osnet_x0_25",
+      "rank1": 91.48,
+      "mAP": 77.39,
+      "speed_up": 5.99,
+      "speed_up_range": [
+        5.92,
+        6.08
+      ],
+      "photos_per_second": 267.2,
+      "size_mb": 1.54
+    },
+    {
+      "model": "osnet_x0_5_192x96",
+      "rank1": 89.46,
+      "mAP": 73.12,
+      "speed_up": 4.69,
+      "speed_up_range": [
+        4.54,
+        4.76
+      ],
+      "photos_per_second": 206.7,
+      "size_mb": 3.24
+    },
+    {
+      "model": "osnet_x0_25_192x96_int8_safe_pc",
+      "rank1": 86.64,
+      "mAP": 66.58,
+      "speed_up": 4.55,
+      "speed_up_range": [
+        4.21,
+        4.76
+      ],
+      "photos_per_second": 205.1,
+      "size_mb": 1.07
+    },
+    {
+      "model": "osnet_x0_25_int8_u8_safe_pc",
+      "rank1": 91.12,
+      "mAP": 76.75,
+      "speed_up": 3.65,
+      "speed_up_range": [
+        3.37,
+        3.73
+      ],
+      "photos_per_second": 145.2,
+      "size_mb": 1.07
+    },
+    {
+      "model": "osnet_x0_25_int8_u8",
+      "rank1": 90.47,
+      "mAP": 75.44,
+      "speed_up": 3.61,
+      "speed_up_range": [
+        3.47,
+        3.72
+      ],
+      "photos_per_second": 143.2,
+      "size_mb": 1.01
+    },
+    {
+      "model": "osnet_x0_25_int8_safe_pc",
+      "rank1": 91.15,
+      "mAP": 76.75,
+      "speed_up": 3.14,
+      "speed_up_range": [
+        3.07,
+        3.19
+      ],
+      "photos_per_second": 139.3,
+      "size_mb": 1.07
+    },
+    {
+      "model": "osnet_x0_25_int8_safe",
+      "rank1": 89.82,
+      "mAP": 74.16,
+      "speed_up": 3.03,
+      "speed_up_range": [
+        2.85,
+        3.12
+      ],
+      "photos_per_second": 133.8,
+      "size_mb": 1.01
+    },
+    {
+      "model": "osnet_x0_25_int8",
+      "rank1": 90.59,
+      "mAP": 75.45,
+      "speed_up": 3.0,
+      "speed_up_range": [
+        2.95,
+        3.12
+      ],
+      "photos_per_second": 135.5,
+      "size_mb": 1.01
+    },
+    {
+      "model": "osnet_x0_5",
+      "rank1": 92.9,
+      "mAP": 81.26,
+      "speed_up": 2.82,
+      "speed_up_range": [
+        2.59,
+        2.89
+      ],
+      "photos_per_second": 124.3,
+      "size_mb": 3.24
+    },
+    {
+      "model": "osnet_x0_5_192x96_int8_safe_pc",
+      "rank1": 87.35,
+      "mAP": 69.48,
+      "speed_up": 2.8,
+      "speed_up_range": [
+        2.68,
+        2.82
+      ],
+      "photos_per_second": 124.8,
+      "size_mb": 1.56
+    },
+    {
+      "model": "osnet_x0_5_int8_u8_safe_pc",
+      "rank1": 92.04,
+      "mAP": 78.93,
+      "speed_up": 2.44,
+      "speed_up_range": [
+        2.4,
+        2.48
+      ],
+      "photos_per_second": 96.8,
+      "size_mb": 1.55
+    },
+    {
+      "model": "osnet_x0_5_int8_u8",
+      "rank1": 91.27,
+      "mAP": 78.19,
+      "speed_up": 2.4,
+      "speed_up_range": [
+        2.27,
+        2.48
+      ],
+      "photos_per_second": 96.2,
+      "size_mb": 1.45
+    },
+    {
+      "model": "osnet_x0_5_int8",
+      "rank1": 91.24,
+      "mAP": 78.18,
+      "speed_up": 1.73,
+      "speed_up_range": [
+        1.6,
+        1.79
+      ],
+      "photos_per_second": 75.8,
+      "size_mb": 1.45
+    },
+    {
+      "model": "osnet_x0_5_int8_safe_pc",
+      "rank1": 92.07,
+      "mAP": 78.93,
+      "speed_up": 1.69,
+      "speed_up_range": [
+        1.58,
+        1.79
+      ],
+      "photos_per_second": 75.5,
+      "size_mb": 1.56
+    },
+    {
+      "model": "osnet_x0_5_int8_safe",
+      "rank1": 88.27,
+      "mAP": 70.53,
+      "speed_up": 1.67,
+      "speed_up_range": [
+        1.61,
+        1.74
+      ],
+      "photos_per_second": 73.7,
+      "size_mb": 1.45
+    },
+    {
+      "model": "osnet_x1_0_int8_u8",
+      "rank1": 93.08,
+      "mAP": 80.84,
+      "speed_up": 1.25,
+      "speed_up_range": [
+        1.24,
+        1.26
+      ],
+      "photos_per_second": 49.6,
+      "size_mb": 3.0
+    },
+    {
+      "model": "osnet_x1_0_int8_u8_safe_pc",
+      "rank1": 93.88,
+      "mAP": 82.61,
+      "speed_up": 1.24,
+      "speed_up_range": [
+        1.09,
+        1.26
+      ],
+      "photos_per_second": 49.2,
+      "size_mb": 3.21
+    },
+    {
+      "model": "osnet_x1_0",
+      "rank1": 94.24,
+      "mAP": 83.57,
+      "speed_up": 1.0,
+      "speed_up_range": [
+        1.0,
+        1.0
+      ],
+      "photos_per_second": 44.8,
+      "size_mb": 9.37
+    },
+    {
+      "model": "osnet_x1_0_int8_safe",
+      "rank1": 92.13,
+      "mAP": 77.89,
+      "speed_up": 0.78,
+      "speed_up_range": [
+        0.71,
+        0.85
+      ],
+      "photos_per_second": 35.3,
+      "size_mb": 3.0
+    },
+    {
+      "model": "osnet_x1_0_int8",
+      "rank1": 92.96,
+      "mAP": 80.83,
+      "speed_up": 0.77,
+      "speed_up_range": [
+        0.75,
+        0.8
+      ],
+      "photos_per_second": 34.8,
+      "size_mb": 3.0
+    },
+    {
+      "model": "osnet_x1_0_int8_safe_pc",
+      "rank1": 93.97,
+      "mAP": 82.62,
+      "speed_up": 0.77,
+      "speed_up_range": [
+        0.75,
+        0.79
+      ],
+      "photos_per_second": 33.9,
+      "size_mb": 3.21
+    }
+  ]
+}

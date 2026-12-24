@@ -1,0 +1,47 @@
+{
+  "train": {
+    "files_in_folder": 12936,
+    "junk": 0,
+    "images_without_junk": 12936,
+    "distractors": 0,
+    "identities": 751,
+    "cameras": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "query": {
+    "files_in_folder": 3368,
+    "junk": 0,
+    "images_without_junk": 3368,
+    "distractors": 0,
+    "identities": 750,
+    "cameras": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "gallery": {
+    "files_in_folder": 19732,
+    "junk": 3819,
+    "images_without_junk": 15913,
+    "distractors": 2798,
+    "identities": 750,
+    "cameras": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  }
+}

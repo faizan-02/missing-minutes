@@ -1,0 +1,181 @@
+{
+  "computer": {
+    "cpu": "AMD Ryzen 5 7430U with Radeon Graphics",
+    "cores": 6,
+    "logical_processors": 12,
+    "windows": "10.0.26300",
+    "python": "3.11.15",
+    "libraries": {
+      "torch": "2.16.0+cpu",
+      "onnxruntime": "1.32.0",
+      "openvino": "2026.5.1",
+      "numpy": "2.4.6",
+      "pillow": "13.0.0"
+    },
+    "plugged_in": true,
+    "windows_power_mode": "best performance",
+    "other_programs_cpu_percent_before": 3.7,
+    "free_memory_mb_before": 5865
+  },
+  "heat_seconds": 60,
+  "rounds": 5,
+  "seconds": 4.0,
+  "results": [
+    {
+      "model": "osnet_x1_0",
+      "runtime": "onnxruntime",
+      "threads": 1,
+      "batch": 1,
+      "cores_used": 1.0,
+      "model_only": {
+        "photos_per_second": 47.5,
+        "rounds": [
+          47.7,
+          47.1,
+          47.5,
+          47.3,
+          47.6
+        ],
+        "spread_percent": 1.2,
+        "latency_ms_median": 20.74,
+        "latency_ms_p95": 22.69
+      },
+      "end_to_end": {
+        "photos_per_second": 45.4,
+        "rounds": [
+          45.6,
+          45.0,
+          45.4,
+          45.2,
+          45.5
+        ],
+        "spread_percent": 1.2,
+        "latency_ms_median": 21.73,
+        "latency_ms_p95": 23.72
+      },
+      "batches_timed": 909,
+      "speed_up": 1.0,
+      "speed_up_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "osnet_x0_25",
+      "runtime": "onnxruntime",
+      "threads": 1,
+      "batch": 1,
+      "cores_used": 1.04,
+      "model_only": {
+        "photos_per_second": 373.4,
+        "rounds": [
+          378.2,
+          373.4,
+          371.2,
+          377.3,
+          341.8
+        ],
+        "spread_percent": 9.7,
+        "latency_ms_median": 2.57,
+        "latency_ms_p95": 3.67
+      },
+      "end_to_end": {
+        "photos_per_second": 295.5,
+        "rounds": [
+          299.7,
+          295.5,
+          293.2,
+          298.6,
+          270.2
+        ],
+        "spread_percent": 10.0,
+        "latency_ms_median": 3.25,
+        "latency_ms_p95": 4.58
+      },
+      "batches_timed": 5827,
+      "speed_up": 6.57,
+      "speed_up_range": [
+        5.94,
+        6.61
+      ]
+    },
+    {
+      "model": "osnet_x1_0",
+      "runtime": "onnxruntime",
+      "threads": 6,
+      "batch": 1,
+      "cores_used": 5.95,
+      "model_only": {
+        "photos_per_second": 99.8,
+        "rounds": [
+          123.7,
+          105.5,
+          99.8,
+          97.5,
+          97.1
+        ],
+        "spread_percent": 26.7,
+        "latency_ms_median": 9.78,
+        "latency_ms_p95": 10.79
+      },
+      "end_to_end": {
+        "photos_per_second": 87.7,
+        "rounds": [
+          106.1,
+          92.3,
+          87.7,
+          85.8,
+          85.1
+        ],
+        "spread_percent": 23.9,
+        "latency_ms_median": 11.14,
+        "latency_ms_p95": 12.24
+      },
+      "batches_timed": 1829,
+      "speed_up": 1.0,
+      "speed_up_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "model": "osnet_x0_25",
+      "runtime": "onnxruntime",
+      "threads": 6,
+      "batch": 1,
+      "cores_used": 5.99,
+      "model_only": {
+        "photos_per_second": 470.4,
+        "rounds": [
+          470.8,
+          470.4,
+          470.5,
+          456.4,
+          442.0
+        ],
+        "spread_percent": 6.1,
+        "latency_ms_median": 2.13,
+        "latency_ms_p95": 2.56
+      },
+      "end_to_end": {
+        "photos_per_second": 318.5,
+        "rounds": [
+          318.5,
+          321.7,
+          322.2,
+          312.2,
+          301.4
+        ],
+        "spread_percent": 6.5,
+        "latency_ms_median": 3.11,
+        "latency_ms_p95": 3.76
+      },
+      "batches_timed": 6300,
+      "speed_up": 3.54,
+      "speed_up_range": [
+        3.0,
+        3.67
+      ]
+    }
+  ]
+}

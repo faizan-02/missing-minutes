@@ -1,0 +1,1367 @@
+{
+  "test_people_per_pair": [
+    79,
+    328
+  ],
+  "thresholds": {
+    "baseline": 0.2,
+    "final": 0.2,
+    "final, heads blurred": 0.2,
+    "baseline, unseen place": 0.78,
+    "final, unseen place": 0.83
+  },
+  "table": [
+    {
+      "crowd": "quiet",
+      "matcher": "perfect",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 168.2,
+      "walkers_correctly_matched_percent": 99.2,
+      "matches_wrong_percent": 0.0,
+      "personal_times_within_10_percent": 100.0,
+      "personal_mean_abs_error_s": 0.0,
+      "median_bias_s": -0.9,
+      "median_typical_abs_error_s": 0.3,
+      "median_error_range_90_percent_s": [
+        -3.4,
+        0.0
+      ],
+      "median_sessions_within_10_percent": 100.0,
+      "p90_bias_s": -6.4,
+      "p90_typical_abs_error_s": 3.6,
+      "p90_error_range_90_percent_s": [
+        -23.0,
+        0.0
+      ],
+      "p90_sessions_within_10_percent": 99.0,
+      "slowdown_detected_percent": 94.0,
+      "false_alarm_percent": 5.3,
+      "measured_slowdown_s": 59.7,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -263.7
+    },
+    {
+      "crowd": "quiet",
+      "matcher": "baseline",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 163.9,
+      "walkers_correctly_matched_percent": 96.1,
+      "matches_wrong_percent": 0.6,
+      "personal_times_within_10_percent": 99.4,
+      "personal_mean_abs_error_s": 0.5,
+      "median_bias_s": -0.7,
+      "median_typical_abs_error_s": 1.0,
+      "median_error_range_90_percent_s": [
+        -5.5,
+        2.8
+      ],
+      "median_sessions_within_10_percent": 100.0,
+      "p90_bias_s": -4.2,
+      "p90_typical_abs_error_s": 4.0,
+      "p90_error_range_90_percent_s": [
+        -21.0,
+        8.7
+      ],
+      "p90_sessions_within_10_percent": 99.0,
+      "slowdown_detected_percent": 94.7,
+      "false_alarm_percent": 4.7,
+      "measured_slowdown_s": 59.6,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -253.2
+    },
+    {
+      "crowd": "quiet",
+      "matcher": "final",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 162.0,
+      "walkers_correctly_matched_percent": 94.7,
+      "matches_wrong_percent": 0.9,
+      "personal_times_within_10_percent": 99.1,
+      "personal_mean_abs_error_s": 0.7,
+      "median_bias_s": -0.6,
+      "median_typical_abs_error_s": 1.1,
+      "median_error_range_90_percent_s": [
+        -4.5,
+        2.9
+      ],
+      "median_sessions_within_10_percent": 100.0,
+      "p90_bias_s": -3.0,
+      "p90_typical_abs_error_s": 3.9,
+      "p90_error_range_90_percent_s": [
+        -22.3,
+        10.9
+      ],
+      "p90_sessions_within_10_percent": 97.3,
+      "slowdown_detected_percent": 94.0,
+      "false_alarm_percent": 3.7,
+      "measured_slowdown_s": 59.6,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -251.9
+    },
+    {
+      "crowd": "quiet",
+      "matcher": "final, heads blurred",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 158.7,
+      "walkers_correctly_matched_percent": 92.3,
+      "matches_wrong_percent": 1.5,
+      "personal_times_within_10_percent": 98.6,
+      "personal_mean_abs_error_s": 1.2,
+      "median_bias_s": -0.5,
+      "median_typical_abs_error_s": 1.3,
+      "median_error_range_90_percent_s": [
+        -6.1,
+        4.5
+      ],
+      "median_sessions_within_10_percent": 100.0,
+      "p90_bias_s": -1.8,
+      "p90_typical_abs_error_s": 4.4,
+      "p90_error_range_90_percent_s": [
+        -22.9,
+        17.5
+      ],
+      "p90_sessions_within_10_percent": 97.0,
+      "slowdown_detected_percent": 93.0,
+      "false_alarm_percent": 4.3,
+      "measured_slowdown_s": 59.2,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -250.6
+    },
+    {
+      "crowd": "quiet",
+      "matcher": "baseline, unseen place",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 44.5,
+      "walkers_correctly_matched_percent": 25.9,
+      "matches_wrong_percent": 1.4,
+      "personal_times_within_10_percent": 98.7,
+      "personal_mean_abs_error_s": 2.2,
+      "median_bias_s": 2.0,
+      "median_typical_abs_error_s": 9.4,
+      "median_error_range_90_percent_s": [
+        -28.8,
+        32.4
+      ],
+      "median_sessions_within_10_percent": 74.7,
+      "p90_bias_s": -5.2,
+      "p90_typical_abs_error_s": 25.2,
+      "p90_error_range_90_percent_s": [
+        -74.9,
+        78.0
+      ],
+      "p90_sessions_within_10_percent": 61.7,
+      "slowdown_detected_percent": 50.3,
+      "false_alarm_percent": 3.0,
+      "measured_slowdown_s": 61.4,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -262.0
+    },
+    {
+      "crowd": "quiet",
+      "matcher": "final, unseen place",
+      "sessions": 300,
+      "sessions_with_5_matches": 268,
+      "matches_per_session": 20.5,
+      "walkers_correctly_matched_percent": 11.9,
+      "matches_wrong_percent": 1.4,
+      "personal_times_within_10_percent": 98.7,
+      "personal_mean_abs_error_s": 2.9,
+      "median_bias_s": 2.1,
+      "median_typical_abs_error_s": 16.0,
+      "median_error_range_90_percent_s": [
+        -41.6,
+        59.7
+      ],
+      "median_sessions_within_10_percent": 47.3,
+      "p90_bias_s": -17.5,
+      "p90_typical_abs_error_s": 34.4,
+      "p90_error_range_90_percent_s": [
+        -114.8,
+        78.3
+      ],
+      "p90_sessions_within_10_percent": 44.0,
+      "slowdown_detected_percent": 23.7,
+      "false_alarm_percent": 3.3,
+      "measured_slowdown_s": 58.8,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -276.5
+    },
+    {
+      "crowd": "quiet",
+      "matcher": "random",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 95.3,
+      "walkers_correctly_matched_percent": 3.1,
+      "matches_wrong_percent": 94.5,
+      "personal_times_within_10_percent": 10.8,
+      "personal_mean_abs_error_s": 168.9,
+      "median_bias_s": 117.2,
+      "median_typical_abs_error_s": 117.8,
+      "median_error_range_90_percent_s": [
+        64.1,
+        166.1
+      ],
+      "median_sessions_within_10_percent": 0.0,
+      "p90_bias_s": 190.2,
+      "p90_typical_abs_error_s": 190.6,
+      "p90_error_range_90_percent_s": [
+        136.7,
+        248.1
+      ],
+      "p90_sessions_within_10_percent": 0.0,
+      "slowdown_detected_percent": 5.3,
+      "false_alarm_percent": 7.0,
+      "measured_slowdown_s": 3.0,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -66.3
+    },
+    {
+      "crowd": "normal",
+      "matcher": "perfect",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 168.2,
+      "walkers_correctly_matched_percent": 99.2,
+      "matches_wrong_percent": 0.0,
+      "personal_times_within_10_percent": 100.0,
+      "personal_mean_abs_error_s": 0.0,
+      "median_bias_s": -0.9,
+      "median_typical_abs_error_s": 0.3,
+      "median_error_range_90_percent_s": [
+        -3.4,
+        0.0
+      ],
+      "median_sessions_within_10_percent": 100.0,
+      "p90_bias_s": -6.4,
+      "p90_typical_abs_error_s": 3.6,
+      "p90_error_range_90_percent_s": [
+        -23.0,
+        0.0
+      ],
+      "p90_sessions_within_10_percent": 99.0,
+      "slowdown_detected_percent": 94.0,
+      "false_alarm_percent": 5.3,
+      "measured_slowdown_s": 59.7,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -263.7
+    },
+    {
+      "crowd": "normal",
+      "matcher": "baseline",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 159.4,
+      "walkers_correctly_matched_percent": 92.7,
+      "matches_wrong_percent": 1.4,
+      "personal_times_within_10_percent": 98.6,
+      "personal_mean_abs_error_s": 1.4,
+      "median_bias_s": -0.3,
+      "median_typical_abs_error_s": 1.2,
+      "median_error_range_90_percent_s": [
+        -6.1,
+        5.1
+      ],
+      "median_sessions_within_10_percent": 100.0,
+      "p90_bias_s": -1.4,
+      "p90_typical_abs_error_s": 5.1,
+      "p90_error_range_90_percent_s": [
+        -20.5,
+        17.8
+      ],
+      "p90_sessions_within_10_percent": 98.7,
+      "slowdown_detected_percent": 93.0,
+      "false_alarm_percent": 5.7,
+      "measured_slowdown_s": 59.3,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -251.4
+    },
+    {
+      "crowd": "normal",
+      "matcher": "final",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 155.5,
+      "walkers_correctly_matched_percent": 89.9,
+      "matches_wrong_percent": 2.0,
+      "personal_times_within_10_percent": 98.0,
+      "personal_mean_abs_error_s": 1.8,
+      "median_bias_s": 0.1,
+      "median_typical_abs_error_s": 1.8,
+      "median_error_range_90_percent_s": [
+        -6.0,
+        6.5
+      ],
+      "median_sessions_within_10_percent": 100.0,
+      "p90_bias_s": 0.4,
+      "p90_typical_abs_error_s": 6.3,
+      "p90_error_range_90_percent_s": [
+        -20.0,
+        20.4
+      ],
+      "p90_sessions_within_10_percent": 97.7,
+      "slowdown_detected_percent": 92.7,
+      "false_alarm_percent": 4.3,
+      "measured_slowdown_s": 59.2,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -247.8
+    },
+    {
+      "crowd": "normal",
+      "matcher": "final, heads blurred",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 149.6,
+      "walkers_correctly_matched_percent": 85.4,
+      "matches_wrong_percent": 3.3,
+      "personal_times_within_10_percent": 96.8,
+      "personal_mean_abs_error_s": 3.2,
+      "median_bias_s": 0.4,
+      "median_typical_abs_error_s": 2.4,
+      "median_error_range_90_percent_s": [
+        -7.7,
+        8.6
+      ],
+      "median_sessions_within_10_percent": 99.0,
+      "p90_bias_s": 3.6,
+      "p90_typical_abs_error_s": 8.4,
+      "p90_error_range_90_percent_s": [
+        -22.3,
+        31.0
+      ],
+      "p90_sessions_within_10_percent": 93.0,
+      "slowdown_detected_percent": 91.0,
+      "false_alarm_percent": 5.7,
+      "measured_slowdown_s": 58.8,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -243.6
+    },
+    {
+      "crowd": "normal",
+      "matcher": "baseline, unseen place",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 44.8,
+      "walkers_correctly_matched_percent": 25.3,
+      "matches_wrong_percent": 4.4,
+      "personal_times_within_10_percent": 95.9,
+      "personal_mean_abs_error_s": 6.3,
+      "median_bias_s": 4.3,
+      "median_typical_abs_error_s": 11.4,
+      "median_error_range_90_percent_s": [
+        -27.3,
+        38.8
+      ],
+      "median_sessions_within_10_percent": 70.0,
+      "p90_bias_s": 3.8,
+      "p90_typical_abs_error_s": 24.8,
+      "p90_error_range_90_percent_s": [
+        -67.1,
+        81.2
+      ],
+      "p90_sessions_within_10_percent": 60.0,
+      "slowdown_detected_percent": 45.0,
+      "false_alarm_percent": 3.7,
+      "measured_slowdown_s": 60.7,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -250.7
+    },
+    {
+      "crowd": "normal",
+      "matcher": "final, unseen place",
+      "sessions": 300,
+      "sessions_with_5_matches": 268,
+      "matches_per_session": 20.8,
+      "walkers_correctly_matched_percent": 11.7,
+      "matches_wrong_percent": 4.3,
+      "personal_times_within_10_percent": 95.9,
+      "personal_mean_abs_error_s": 7.1,
+      "median_bias_s": 3.9,
+      "median_typical_abs_error_s": 16.8,
+      "median_error_range_90_percent_s": [
+        -43.9,
+        60.6
+      ],
+      "median_sessions_within_10_percent": 45.3,
+      "p90_bias_s": -11.7,
+      "p90_typical_abs_error_s": 34.7,
+      "p90_error_range_90_percent_s": [
+        -119.2,
+        82.5
+      ],
+      "p90_sessions_within_10_percent": 42.3,
+      "slowdown_detected_percent": 22.7,
+      "false_alarm_percent": 4.3,
+      "measured_slowdown_s": 56.3,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -268.0
+    },
+    {
+      "crowd": "normal",
+      "matcher": "random",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 92.1,
+      "walkers_correctly_matched_percent": 0.9,
+      "matches_wrong_percent": 98.4,
+      "personal_times_within_10_percent": 7.4,
+      "personal_mean_abs_error_s": 169.4,
+      "median_bias_s": 106.8,
+      "median_typical_abs_error_s": 106.5,
+      "median_error_range_90_percent_s": [
+        52.1,
+        161.0
+      ],
+      "median_sessions_within_10_percent": 1.3,
+      "p90_bias_s": 179.6,
+      "p90_typical_abs_error_s": 183.8,
+      "p90_error_range_90_percent_s": [
+        112.2,
+        230.9
+      ],
+      "p90_sessions_within_10_percent": 0.0,
+      "slowdown_detected_percent": 3.7,
+      "false_alarm_percent": 3.3,
+      "measured_slowdown_s": 1.2,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -71.4
+    },
+    {
+      "crowd": "busy",
+      "matcher": "perfect",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 168.2,
+      "walkers_correctly_matched_percent": 99.2,
+      "matches_wrong_percent": 0.0,
+      "personal_times_within_10_percent": 100.0,
+      "personal_mean_abs_error_s": 0.0,
+      "median_bias_s": -0.9,
+      "median_typical_abs_error_s": 0.3,
+      "median_error_range_90_percent_s": [
+        -3.4,
+        0.0
+      ],
+      "median_sessions_within_10_percent": 100.0,
+      "p90_bias_s": -6.4,
+      "p90_typical_abs_error_s": 3.6,
+      "p90_error_range_90_percent_s": [
+        -23.0,
+        0.0
+      ],
+      "p90_sessions_within_10_percent": 99.0,
+      "slowdown_detected_percent": 94.0,
+      "false_alarm_percent": 5.3,
+      "measured_slowdown_s": 59.7,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -263.7
+    },
+    {
+      "crowd": "busy",
+      "matcher": "baseline",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 155.5,
+      "walkers_correctly_matched_percent": 89.7,
+      "matches_wrong_percent": 2.3,
+      "personal_times_within_10_percent": 97.8,
+      "personal_mean_abs_error_s": 2.1,
+      "median_bias_s": -0.5,
+      "median_typical_abs_error_s": 1.8,
+      "median_error_range_90_percent_s": [
+        -7.7,
+        5.4
+      ],
+      "median_sessions_within_10_percent": 99.7,
+      "p90_bias_s": -0.7,
+      "p90_typical_abs_error_s": 5.0,
+      "p90_error_range_90_percent_s": [
+        -23.4,
+        14.4
+      ],
+      "p90_sessions_within_10_percent": 97.3,
+      "slowdown_detected_percent": 91.7,
+      "false_alarm_percent": 5.0,
+      "measured_slowdown_s": 59.1,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -249.9
+    },
+    {
+      "crowd": "busy",
+      "matcher": "final",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 150.3,
+      "walkers_correctly_matched_percent": 85.8,
+      "matches_wrong_percent": 3.2,
+      "personal_times_within_10_percent": 96.9,
+      "personal_mean_abs_error_s": 2.9,
+      "median_bias_s": -0.1,
+      "median_typical_abs_error_s": 1.9,
+      "median_error_range_90_percent_s": [
+        -9.0,
+        7.4
+      ],
+      "median_sessions_within_10_percent": 100.0,
+      "p90_bias_s": 0.7,
+      "p90_typical_abs_error_s": 6.7,
+      "p90_error_range_90_percent_s": [
+        -23.3,
+        23.0
+      ],
+      "p90_sessions_within_10_percent": 96.7,
+      "slowdown_detected_percent": 92.0,
+      "false_alarm_percent": 5.3,
+      "measured_slowdown_s": 58.8,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -247.7
+    },
+    {
+      "crowd": "busy",
+      "matcher": "final, heads blurred",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 142.6,
+      "walkers_correctly_matched_percent": 80.0,
+      "matches_wrong_percent": 5.0,
+      "personal_times_within_10_percent": 95.2,
+      "personal_mean_abs_error_s": 4.8,
+      "median_bias_s": 0.5,
+      "median_typical_abs_error_s": 2.9,
+      "median_error_range_90_percent_s": [
+        -9.4,
+        9.8
+      ],
+      "median_sessions_within_10_percent": 99.3,
+      "p90_bias_s": 5.4,
+      "p90_typical_abs_error_s": 10.2,
+      "p90_error_range_90_percent_s": [
+        -25.7,
+        34.9
+      ],
+      "p90_sessions_within_10_percent": 92.7,
+      "slowdown_detected_percent": 91.3,
+      "false_alarm_percent": 5.3,
+      "measured_slowdown_s": 59.2,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -242.4
+    },
+    {
+      "crowd": "busy",
+      "matcher": "baseline, unseen place",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 45.1,
+      "walkers_correctly_matched_percent": 24.6,
+      "matches_wrong_percent": 7.5,
+      "personal_times_within_10_percent": 92.9,
+      "personal_mean_abs_error_s": 10.6,
+      "median_bias_s": 4.7,
+      "median_typical_abs_error_s": 11.3,
+      "median_error_range_90_percent_s": [
+        -26.9,
+        41.3
+      ],
+      "median_sessions_within_10_percent": 70.7,
+      "p90_bias_s": 9.1,
+      "p90_typical_abs_error_s": 25.4,
+      "p90_error_range_90_percent_s": [
+        -65.9,
+        88.0
+      ],
+      "p90_sessions_within_10_percent": 57.7,
+      "slowdown_detected_percent": 43.0,
+      "false_alarm_percent": 2.7,
+      "measured_slowdown_s": 58.8,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -244.7
+    },
+    {
+      "crowd": "busy",
+      "matcher": "final, unseen place",
+      "sessions": 300,
+      "sessions_with_5_matches": 270,
+      "matches_per_session": 21.1,
+      "walkers_correctly_matched_percent": 11.5,
+      "matches_wrong_percent": 7.6,
+      "personal_times_within_10_percent": 92.9,
+      "personal_mean_abs_error_s": 11.3,
+      "median_bias_s": 4.2,
+      "median_typical_abs_error_s": 16.0,
+      "median_error_range_90_percent_s": [
+        -43.6,
+        60.6
+      ],
+      "median_sessions_within_10_percent": 48.3,
+      "p90_bias_s": -6.8,
+      "p90_typical_abs_error_s": 36.8,
+      "p90_error_range_90_percent_s": [
+        -118.6,
+        97.4
+      ],
+      "p90_sessions_within_10_percent": 41.7,
+      "slowdown_detected_percent": 22.3,
+      "false_alarm_percent": 4.3,
+      "measured_slowdown_s": 55.4,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -264.3
+    },
+    {
+      "crowd": "busy",
+      "matcher": "random",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 90.0,
+      "walkers_correctly_matched_percent": 0.5,
+      "matches_wrong_percent": 99.1,
+      "personal_times_within_10_percent": 7.2,
+      "personal_mean_abs_error_s": 151.6,
+      "median_bias_s": 70.4,
+      "median_typical_abs_error_s": 75.9,
+      "median_error_range_90_percent_s": [
+        5.3,
+        121.3
+      ],
+      "median_sessions_within_10_percent": 11.0,
+      "p90_bias_s": 134.0,
+      "p90_typical_abs_error_s": 148.4,
+      "p90_error_range_90_percent_s": [
+        18.7,
+        213.9
+      ],
+      "p90_sessions_within_10_percent": 5.7,
+      "slowdown_detected_percent": 4.7,
+      "false_alarm_percent": 6.0,
+      "measured_slowdown_s": 2.0,
+      "stuck_people_found_percent": 0.0,
+      "stuck_p90_bias_s": -109.4
+    }
+  ],
+  "with_strangers": [
+    {
+      "crowd": "quiet",
+      "matcher": "perfect",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 111.8,
+      "walkers_correctly_matched_percent": 99.2,
+      "matches_wrong_percent": 0.0,
+      "personal_times_within_10_percent": 100.0,
+      "personal_mean_abs_error_s": 0.0,
+      "median_bias_s": -0.9,
+      "median_typical_abs_error_s": 0.2,
+      "median_error_range_90_percent_s": [
+        -4.2,
+        0.0
+      ],
+      "median_sessions_within_10_percent": 100.0,
+      "p90_bias_s": -6.7,
+      "p90_typical_abs_error_s": 2.1,
+      "p90_error_range_90_percent_s": [
+        -29.0,
+        0.0
+      ],
+      "p90_sessions_within_10_percent": 97.3,
+      "slowdown_detected_percent": 88.0
+    },
+    {
+      "crowd": "quiet",
+      "matcher": "baseline",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 114.8,
+      "walkers_correctly_matched_percent": 96.6,
+      "matches_wrong_percent": 5.1,
+      "personal_times_within_10_percent": 94.9,
+      "personal_mean_abs_error_s": 2.0,
+      "median_bias_s": 1.5,
+      "median_typical_abs_error_s": 2.1,
+      "median_error_range_90_percent_s": [
+        -4.8,
+        8.1
+      ],
+      "median_sessions_within_10_percent": 99.0,
+      "p90_bias_s": 9.8,
+      "p90_typical_abs_error_s": 9.4,
+      "p90_error_range_90_percent_s": [
+        -14.8,
+        48.0
+      ],
+      "p90_sessions_within_10_percent": 87.3,
+      "slowdown_detected_percent": 84.0
+    },
+    {
+      "crowd": "quiet",
+      "matcher": "final",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 114.1,
+      "walkers_correctly_matched_percent": 95.2,
+      "matches_wrong_percent": 5.9,
+      "personal_times_within_10_percent": 94.1,
+      "personal_mean_abs_error_s": 2.6,
+      "median_bias_s": 2.5,
+      "median_typical_abs_error_s": 2.6,
+      "median_error_range_90_percent_s": [
+        -5.3,
+        11.5
+      ],
+      "median_sessions_within_10_percent": 99.0,
+      "p90_bias_s": 13.7,
+      "p90_typical_abs_error_s": 10.6,
+      "p90_error_range_90_percent_s": [
+        -11.6,
+        53.0
+      ],
+      "p90_sessions_within_10_percent": 82.3,
+      "slowdown_detected_percent": 83.3
+    },
+    {
+      "crowd": "quiet",
+      "matcher": "final, heads blurred",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 112.3,
+      "walkers_correctly_matched_percent": 93.1,
+      "matches_wrong_percent": 6.6,
+      "personal_times_within_10_percent": 93.5,
+      "personal_mean_abs_error_s": 3.5,
+      "median_bias_s": 2.6,
+      "median_typical_abs_error_s": 3.1,
+      "median_error_range_90_percent_s": [
+        -6.6,
+        11.2
+      ],
+      "median_sessions_within_10_percent": 97.7,
+      "p90_bias_s": 15.6,
+      "p90_typical_abs_error_s": 11.7,
+      "p90_error_range_90_percent_s": [
+        -9.1,
+        56.0
+      ],
+      "p90_sessions_within_10_percent": 80.3,
+      "slowdown_detected_percent": 82.0
+    },
+    {
+      "crowd": "quiet",
+      "matcher": "baseline, unseen place",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 29.5,
+      "walkers_correctly_matched_percent": 25.7,
+      "matches_wrong_percent": 1.6,
+      "personal_times_within_10_percent": 98.4,
+      "personal_mean_abs_error_s": 2.2,
+      "median_bias_s": -0.2,
+      "median_typical_abs_error_s": 12.2,
+      "median_error_range_90_percent_s": [
+        -42.1,
+        38.1
+      ],
+      "median_sessions_within_10_percent": 65.0,
+      "p90_bias_s": -11.3,
+      "p90_typical_abs_error_s": 30.7,
+      "p90_error_range_90_percent_s": [
+        -87.8,
+        80.4
+      ],
+      "p90_sessions_within_10_percent": 52.7,
+      "slowdown_detected_percent": 39.0
+    },
+    {
+      "crowd": "quiet",
+      "matcher": "final, unseen place",
+      "sessions": 300,
+      "sessions_with_5_matches": 226,
+      "matches_per_session": 13.5,
+      "walkers_correctly_matched_percent": 11.8,
+      "matches_wrong_percent": 1.6,
+      "personal_times_within_10_percent": 98.5,
+      "personal_mean_abs_error_s": 2.6,
+      "median_bias_s": 0.5,
+      "median_typical_abs_error_s": 15.8,
+      "median_error_range_90_percent_s": [
+        -51.3,
+        64.6
+      ],
+      "median_sessions_within_10_percent": 42.0,
+      "p90_bias_s": -28.5,
+      "p90_typical_abs_error_s": 41.1,
+      "p90_error_range_90_percent_s": [
+        -124.7,
+        77.6
+      ],
+      "p90_sessions_within_10_percent": 30.0,
+      "slowdown_detected_percent": 15.7
+    },
+    {
+      "crowd": "quiet",
+      "matcher": "random",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 77.8,
+      "walkers_correctly_matched_percent": 3.8,
+      "matches_wrong_percent": 94.5,
+      "personal_times_within_10_percent": 11.0,
+      "personal_mean_abs_error_s": 169.3,
+      "median_bias_s": 117.5,
+      "median_typical_abs_error_s": 117.4,
+      "median_error_range_90_percent_s": [
+        57.8,
+        178.3
+      ],
+      "median_sessions_within_10_percent": 0.7,
+      "p90_bias_s": 191.5,
+      "p90_typical_abs_error_s": 193.0,
+      "p90_error_range_90_percent_s": [
+        136.7,
+        244.3
+      ],
+      "p90_sessions_within_10_percent": 0.0,
+      "slowdown_detected_percent": 2.0
+    },
+    {
+      "crowd": "normal",
+      "matcher": "perfect",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 111.8,
+      "walkers_correctly_matched_percent": 99.2,
+      "matches_wrong_percent": 0.0,
+      "personal_times_within_10_percent": 100.0,
+      "personal_mean_abs_error_s": 0.0,
+      "median_bias_s": -0.9,
+      "median_typical_abs_error_s": 0.2,
+      "median_error_range_90_percent_s": [
+        -4.2,
+        0.0
+      ],
+      "median_sessions_within_10_percent": 100.0,
+      "p90_bias_s": -6.7,
+      "p90_typical_abs_error_s": 2.1,
+      "p90_error_range_90_percent_s": [
+        -29.0,
+        0.0
+      ],
+      "p90_sessions_within_10_percent": 97.3,
+      "slowdown_detected_percent": 88.0
+    },
+    {
+      "crowd": "normal",
+      "matcher": "baseline",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 112.2,
+      "walkers_correctly_matched_percent": 93.4,
+      "matches_wrong_percent": 6.2,
+      "personal_times_within_10_percent": 93.9,
+      "personal_mean_abs_error_s": 3.4,
+      "median_bias_s": 1.8,
+      "median_typical_abs_error_s": 2.6,
+      "median_error_range_90_percent_s": [
+        -6.6,
+        9.4
+      ],
+      "median_sessions_within_10_percent": 99.3,
+      "p90_bias_s": 12.0,
+      "p90_typical_abs_error_s": 11.3,
+      "p90_error_range_90_percent_s": [
+        -12.9,
+        44.8
+      ],
+      "p90_sessions_within_10_percent": 84.3,
+      "slowdown_detected_percent": 85.3
+    },
+    {
+      "crowd": "normal",
+      "matcher": "final",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 110.7,
+      "walkers_correctly_matched_percent": 90.8,
+      "matches_wrong_percent": 7.6,
+      "personal_times_within_10_percent": 92.6,
+      "personal_mean_abs_error_s": 4.9,
+      "median_bias_s": 2.9,
+      "median_typical_abs_error_s": 3.4,
+      "median_error_range_90_percent_s": [
+        -6.6,
+        14.0
+      ],
+      "median_sessions_within_10_percent": 97.3,
+      "p90_bias_s": 16.6,
+      "p90_typical_abs_error_s": 13.9,
+      "p90_error_range_90_percent_s": [
+        -8.6,
+        62.2
+      ],
+      "p90_sessions_within_10_percent": 81.0,
+      "slowdown_detected_percent": 83.0
+    },
+    {
+      "crowd": "normal",
+      "matcher": "final, heads blurred",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 107.3,
+      "walkers_correctly_matched_percent": 86.7,
+      "matches_wrong_percent": 8.9,
+      "personal_times_within_10_percent": 91.3,
+      "personal_mean_abs_error_s": 6.8,
+      "median_bias_s": 3.5,
+      "median_typical_abs_error_s": 4.4,
+      "median_error_range_90_percent_s": [
+        -8.2,
+        16.5
+      ],
+      "median_sessions_within_10_percent": 95.3,
+      "p90_bias_s": 20.6,
+      "p90_typical_abs_error_s": 18.0,
+      "p90_error_range_90_percent_s": [
+        -13.4,
+        70.6
+      ],
+      "p90_sessions_within_10_percent": 70.0,
+      "slowdown_detected_percent": 79.3
+    },
+    {
+      "crowd": "normal",
+      "matcher": "baseline, unseen place",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 30.0,
+      "walkers_correctly_matched_percent": 25.2,
+      "matches_wrong_percent": 5.4,
+      "personal_times_within_10_percent": 94.9,
+      "personal_mean_abs_error_s": 7.5,
+      "median_bias_s": 2.5,
+      "median_typical_abs_error_s": 12.4,
+      "median_error_range_90_percent_s": [
+        -41.8,
+        41.5
+      ],
+      "median_sessions_within_10_percent": 61.7,
+      "p90_bias_s": 0.2,
+      "p90_typical_abs_error_s": 29.7,
+      "p90_error_range_90_percent_s": [
+        -94.3,
+        99.1
+      ],
+      "p90_sessions_within_10_percent": 54.0,
+      "slowdown_detected_percent": 35.7
+    },
+    {
+      "crowd": "normal",
+      "matcher": "final, unseen place",
+      "sessions": 300,
+      "sessions_with_5_matches": 231,
+      "matches_per_session": 13.8,
+      "walkers_correctly_matched_percent": 11.6,
+      "matches_wrong_percent": 5.1,
+      "personal_times_within_10_percent": 95.0,
+      "personal_mean_abs_error_s": 9.0,
+      "median_bias_s": 4.5,
+      "median_typical_abs_error_s": 16.5,
+      "median_error_range_90_percent_s": [
+        -52.4,
+        71.6
+      ],
+      "median_sessions_within_10_percent": 39.3,
+      "p90_bias_s": -13.9,
+      "p90_typical_abs_error_s": 45.7,
+      "p90_error_range_90_percent_s": [
+        -120.7,
+        92.0
+      ],
+      "p90_sessions_within_10_percent": 28.0,
+      "slowdown_detected_percent": 14.0
+    },
+    {
+      "crowd": "normal",
+      "matcher": "random",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 75.5,
+      "walkers_correctly_matched_percent": 1.1,
+      "matches_wrong_percent": 98.3,
+      "personal_times_within_10_percent": 7.4,
+      "personal_mean_abs_error_s": 168.5,
+      "median_bias_s": 101.4,
+      "median_typical_abs_error_s": 103.7,
+      "median_error_range_90_percent_s": [
+        33.0,
+        157.8
+      ],
+      "median_sessions_within_10_percent": 3.3,
+      "p90_bias_s": 177.8,
+      "p90_typical_abs_error_s": 180.7,
+      "p90_error_range_90_percent_s": [
+        101.6,
+        235.8
+      ],
+      "p90_sessions_within_10_percent": 0.3,
+      "slowdown_detected_percent": 2.3
+    },
+    {
+      "crowd": "busy",
+      "matcher": "perfect",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 111.8,
+      "walkers_correctly_matched_percent": 99.2,
+      "matches_wrong_percent": 0.0,
+      "personal_times_within_10_percent": 100.0,
+      "personal_mean_abs_error_s": 0.0,
+      "median_bias_s": -0.9,
+      "median_typical_abs_error_s": 0.2,
+      "median_error_range_90_percent_s": [
+        -4.2,
+        0.0
+      ],
+      "median_sessions_within_10_percent": 100.0,
+      "p90_bias_s": -6.7,
+      "p90_typical_abs_error_s": 2.1,
+      "p90_error_range_90_percent_s": [
+        -29.0,
+        0.0
+      ],
+      "p90_sessions_within_10_percent": 97.3,
+      "slowdown_detected_percent": 88.0
+    },
+    {
+      "crowd": "busy",
+      "matcher": "baseline",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 110.2,
+      "walkers_correctly_matched_percent": 90.6,
+      "matches_wrong_percent": 7.4,
+      "personal_times_within_10_percent": 92.8,
+      "personal_mean_abs_error_s": 4.8,
+      "median_bias_s": 1.7,
+      "median_typical_abs_error_s": 2.6,
+      "median_error_range_90_percent_s": [
+        -6.9,
+        11.1
+      ],
+      "median_sessions_within_10_percent": 97.7,
+      "p90_bias_s": 11.2,
+      "p90_typical_abs_error_s": 12.1,
+      "p90_error_range_90_percent_s": [
+        -21.3,
+        45.7
+      ],
+      "p90_sessions_within_10_percent": 87.0,
+      "slowdown_detected_percent": 82.3
+    },
+    {
+      "crowd": "busy",
+      "matcher": "final",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 107.6,
+      "walkers_correctly_matched_percent": 87.0,
+      "matches_wrong_percent": 8.9,
+      "personal_times_within_10_percent": 91.4,
+      "personal_mean_abs_error_s": 6.5,
+      "median_bias_s": 2.1,
+      "median_typical_abs_error_s": 3.7,
+      "median_error_range_90_percent_s": [
+        -8.3,
+        12.8
+      ],
+      "median_sessions_within_10_percent": 98.3,
+      "p90_bias_s": 13.3,
+      "p90_typical_abs_error_s": 12.3,
+      "p90_error_range_90_percent_s": [
+        -16.3,
+        56.6
+      ],
+      "p90_sessions_within_10_percent": 81.3,
+      "slowdown_detected_percent": 81.0
+    },
+    {
+      "crowd": "busy",
+      "matcher": "final, heads blurred",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 103.3,
+      "walkers_correctly_matched_percent": 81.7,
+      "matches_wrong_percent": 10.9,
+      "personal_times_within_10_percent": 89.5,
+      "personal_mean_abs_error_s": 9.0,
+      "median_bias_s": 2.9,
+      "median_typical_abs_error_s": 4.1,
+      "median_error_range_90_percent_s": [
+        -8.5,
+        16.2
+      ],
+      "median_sessions_within_10_percent": 95.7,
+      "p90_bias_s": 16.3,
+      "p90_typical_abs_error_s": 18.6,
+      "p90_error_range_90_percent_s": [
+        -25.0,
+        62.5
+      ],
+      "p90_sessions_within_10_percent": 74.7,
+      "slowdown_detected_percent": 76.3
+    },
+    {
+      "crowd": "busy",
+      "matcher": "baseline, unseen place",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 30.7,
+      "walkers_correctly_matched_percent": 24.6,
+      "matches_wrong_percent": 9.4,
+      "personal_times_within_10_percent": 91.1,
+      "personal_mean_abs_error_s": 12.6,
+      "median_bias_s": 3.9,
+      "median_typical_abs_error_s": 14.1,
+      "median_error_range_90_percent_s": [
+        -38.7,
+        40.6
+      ],
+      "median_sessions_within_10_percent": 59.7,
+      "p90_bias_s": 7.9,
+      "p90_typical_abs_error_s": 29.5,
+      "p90_error_range_90_percent_s": [
+        -82.5,
+        103.5
+      ],
+      "p90_sessions_within_10_percent": 54.0,
+      "slowdown_detected_percent": 34.0
+    },
+    {
+      "crowd": "busy",
+      "matcher": "final, unseen place",
+      "sessions": 300,
+      "sessions_with_5_matches": 235,
+      "matches_per_session": 14.2,
+      "walkers_correctly_matched_percent": 11.5,
+      "matches_wrong_percent": 9.0,
+      "personal_times_within_10_percent": 91.8,
+      "personal_mean_abs_error_s": 12.9,
+      "median_bias_s": 4.0,
+      "median_typical_abs_error_s": 18.0,
+      "median_error_range_90_percent_s": [
+        -55.0,
+        68.5
+      ],
+      "median_sessions_within_10_percent": 39.3,
+      "p90_bias_s": -13.0,
+      "p90_typical_abs_error_s": 42.9,
+      "p90_error_range_90_percent_s": [
+        -131.5,
+        90.7
+      ],
+      "p90_sessions_within_10_percent": 31.7,
+      "slowdown_detected_percent": 13.7
+    },
+    {
+      "crowd": "busy",
+      "matcher": "random",
+      "sessions": 300,
+      "sessions_with_5_matches": 300,
+      "matches_per_session": 73.4,
+      "walkers_correctly_matched_percent": 0.6,
+      "matches_wrong_percent": 99.1,
+      "personal_times_within_10_percent": 7.1,
+      "personal_mean_abs_error_s": 152.7,
+      "median_bias_s": 66.1,
+      "median_typical_abs_error_s": 69.1,
+      "median_error_range_90_percent_s": [
+        -3.9,
+        125.4
+      ],
+      "median_sessions_within_10_percent": 13.3,
+      "p90_bias_s": 135.0,
+      "p90_typical_abs_error_s": 149.2,
+      "p90_error_range_90_percent_s": [
+        10.2,
+        217.9
+      ],
+      "p90_sessions_within_10_percent": 7.7,
+      "slowdown_detected_percent": 3.7
+    }
+  ],
+  "stuck_with_30_minute_window": [
+    {
+      "matcher": "perfect",
+      "stuck_people_found_percent": 100.0,
+      "matches_wrong_percent": 0.0,
+      "p90_bias_s": 0.1
+    },
+    {
+      "matcher": "baseline",
+      "stuck_people_found_percent": 89.8,
+      "matches_wrong_percent": 2.1,
+      "p90_bias_s": 27.9
+    },
+    {
+      "matcher": "final",
+      "stuck_people_found_percent": 86.0,
+      "matches_wrong_percent": 3.0,
+      "p90_bias_s": 36.7
+    },
+    {
+      "matcher": "final, heads blurred",
+      "stuck_people_found_percent": 79.7,
+      "matches_wrong_percent": 4.7,
+      "p90_bias_s": 56.7
+    },
+    {
+      "matcher": "baseline, unseen place",
+      "stuck_people_found_percent": 25.3,
+      "matches_wrong_percent": 7.1,
+      "p90_bias_s": 46.2
+    },
+    {
+      "matcher": "final, unseen place",
+      "stuck_people_found_percent": 11.5,
+      "matches_wrong_percent": 7.2,
+      "p90_bias_s": -2.1
+    },
+    {
+      "matcher": "random",
+      "stuck_people_found_percent": 0.4,
+      "matches_wrong_percent": 99.2,
+      "p90_bias_s": 553.4
+    }
+  ],
+  "pooling": {
+    "perfect": {
+      "1": {
+        "matches": 168,
+        "within_10_percent": 100.0
+      },
+      "5": {
+        "matches": 841,
+        "within_10_percent": 100.0
+      },
+      "10": {
+        "matches": 1682,
+        "within_10_percent": 100.0
+      }
+    },
+    "baseline": {
+      "1": {
+        "matches": 159,
+        "within_10_percent": 100.0
+      },
+      "5": {
+        "matches": 797,
+        "within_10_percent": 100.0
+      },
+      "10": {
+        "matches": 1594,
+        "within_10_percent": 100.0
+      }
+    },
+    "final": {
+      "1": {
+        "matches": 156,
+        "within_10_percent": 100.0
+      },
+      "5": {
+        "matches": 778,
+        "within_10_percent": 100.0
+      },
+      "10": {
+        "matches": 1555,
+        "within_10_percent": 100.0
+      }
+    },
+    "final, heads blurred": {
+      "1": {
+        "matches": 150,
+        "within_10_percent": 99.0
+      },
+      "5": {
+        "matches": 748,
+        "within_10_percent": 100.0
+      },
+      "10": {
+        "matches": 1496,
+        "within_10_percent": 100.0
+      }
+    },
+    "baseline, unseen place": {
+      "1": {
+        "matches": 45,
+        "within_10_percent": 70.0
+      },
+      "5": {
+        "matches": 224,
+        "within_10_percent": 93.3
+      },
+      "10": {
+        "matches": 448,
+        "within_10_percent": 100.0
+      }
+    },
+    "final, unseen place": {
+      "1": {
+        "matches": 21,
+        "within_10_percent": 47.0
+      },
+      "5": {
+        "matches": 104,
+        "within_10_percent": 88.3
+      },
+      "10": {
+        "matches": 208,
+        "within_10_percent": 96.7
+      }
+    },
+    "random": {
+      "1": {
+        "matches": 92,
+        "within_10_percent": 1.3
+      },
+      "5": {
+        "matches": 461,
+        "within_10_percent": 0.0
+      },
+      "10": {
+        "matches": 921,
+        "within_10_percent": 0.0
+      }
+    }
+  },
+  "chain_59_links_percent": {
+    "80%": 0.00019156194260823675,
+    "90%": 0.19966781110160375,
+    "95%": 4.84945252494231,
+    "99%": 55.26834771623851,
+    "99.9%": 94.26789411643325
+  },
+  "chain_measured": {
+    "baseline": {
+      "per_link_percent": 92.7,
+      "all_59_links_percent": 1.142100481227406
+    },
+    "final": {
+      "per_link_percent": 89.9,
+      "all_59_links_percent": 0.18699147710732336
+    },
+    "final, heads blurred": {
+      "per_link_percent": 85.4,
+      "all_59_links_percent": 0.009036793756595366
+    },
+    "baseline, unseen place": {
+      "per_link_percent": 25.3,
+      "all_59_links_percent": 6.082901014729733e-34
+    },
+    "final, unseen place": {
+      "per_link_percent": 11.7,
+      "all_59_links_percent": 1.0543039728136466e-53
+    }
+  },
+  "per_link_needed_for_50_percent": 98.83
+}

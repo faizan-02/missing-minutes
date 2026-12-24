@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Market-1501 may not be redistributed, and this sheet contains its photos
+data/
+results/contact_sheet.png
+# Only the final model is committed
+models/weights/
+*.part
+models/exported/
+results/head_blur_sample.png

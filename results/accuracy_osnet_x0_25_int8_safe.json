@@ -1,0 +1,25 @@
+{
+  "name": "osnet_x0_25_int8_safe",
+  "model_file": "osnet_x0_25_int8_safe.onnx",
+  "input_size": [
+    256,
+    128
+  ],
+  "runtime": "onnxruntime",
+  "query_images": 3368,
+  "gallery_images": 15913,
+  "feature_size": 512,
+  "euclidean_raw": {
+    "rank1": 89.5190023752969,
+    "rank5": 96.1104513064133,
+    "mAP": 71.83002899598678,
+    "queries_scored": 3368
+  },
+  "cosine_normalised": {
+    "rank1": 89.81591448931117,
+    "rank5": 96.52612826603325,
+    "mAP": 74.16408009875961,
+    "queries_scored": 3368
+  },
+  "seconds": 61.2
+}

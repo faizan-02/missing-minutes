@@ -1,0 +1,26 @@
+{
+  "name": "osnet_x0_25_msmt17",
+  "model_file": "osnet_x0_25_msmt17.onnx",
+  "input_size": [
+    256,
+    128
+  ],
+  "heads_blurred": false,
+  "runtime": "onnxruntime",
+  "query_images": 3368,
+  "gallery_images": 15913,
+  "feature_size": 512,
+  "euclidean_raw": {
+    "rank1": 59.76840855106889,
+    "rank5": 76.90023752969121,
+    "mAP": 31.00768702309254,
+    "queries_scored": 3368
+  },
+  "cosine_normalised": {
+    "rank1": 59.82779097387173,
+    "rank5": 77.4940617577197,
+    "mAP": 33.63367785399711,
+    "queries_scored": 3368
+  },
+  "seconds": 39.2
+}

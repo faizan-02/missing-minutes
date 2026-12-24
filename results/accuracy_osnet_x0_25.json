@@ -1,0 +1,25 @@
+{
+  "name": "osnet_x0_25",
+  "model_file": "osnet_x0_25.onnx",
+  "input_size": [
+    256,
+    128
+  ],
+  "runtime": "onnxruntime",
+  "query_images": 3368,
+  "gallery_images": 15913,
+  "feature_size": 512,
+  "euclidean_raw": {
+    "rank1": 91.18171021377673,
+    "rank5": 96.61520190023754,
+    "mAP": 74.93770391924348,
+    "queries_scored": 3368
+  },
+  "cosine_normalised": {
+    "rank1": 91.47862232779097,
+    "rank5": 96.91211401425178,
+    "mAP": 77.3947690137391,
+    "queries_scored": 3368
+  },
+  "seconds": 45.1
+}
